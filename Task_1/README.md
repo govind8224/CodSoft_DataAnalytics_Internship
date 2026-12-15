@@ -1,17 +1,13 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=00D8FF&center=true&vCenter=true&width=850&lines=🚀+CodSoft+Data+Analytics+Internship;🧹+Task+1%3A+Data+Cleaning+%26+Preprocessing;📊+NYC+Motor+Vehicle+Collisions+REST+API+Pipeline" alt="Typing SVG" />
-
-<br/>
+# 🚦 CodSoft Data Analytics Internship — Task 1
+### 🧹 Data Cleaning & Preprocessing | Live NYC Open Data REST API
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
-[![Data Source](https://img.shields.io/badge/API-NYC%20Open%20Data%20Socrata-00A86B?style=for-the-badge&logo=fastapi&logoColor=white)](https://data.cityofnewyork.us/)
-[![Status](https://img.shields.io/badge/Task%201-Completed-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)]()
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+[![Data Source](https://img.shields.io/badge/API-NYC%20Open%20Data-00A86B?style=for-the-badge)](https://data.cityofnewyork.us/)
+[![Status](https://img.shields.io/badge/Task%201-Completed-brightgreen?style=for-the-badge)]()
 
 </div>
 
